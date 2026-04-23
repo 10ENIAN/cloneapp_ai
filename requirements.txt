@@ -1,0 +1,6 @@
+flask==3.0.0
+TTS==0.22.0
+soundfile
+numpy
+scipy
+werkzeug>=3.0.0
